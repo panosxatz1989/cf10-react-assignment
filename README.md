@@ -17,6 +17,14 @@
 ## Εγκατάσταση & Εκτέλεση
 
 1. Κάνε clone το repository:
-   ```bash
+
    git clone [https://github.com/](https://github.com/)<το-username-σου>/<το-repo-σου>.git
    cd <το-repo-σου>
+   
+2. Τρέξε την παρακάτω εντολή για εγκατάσταση των dependencies:
+
+   npm install
+   
+3. Τρέξε την εφαρμογή με την παρακάτω εντολή:
+
+   npm run dev
