@@ -17,14 +17,19 @@
 ## Εγκατάσταση & Εκτέλεση
 
 1. Κάνε clone το repository:
+   ```bash
+   git clone https://github.com/panosxatz1989/cf10-react-assignment.git
+   cd cf10-react-assignment
+   ```
 
-   git clone [https://github.com/](https://github.com/)<το-username-σου>/<το-repo-σου>.git
-   cd <το-repo-σου>
-   
-2. Τρέξε την παρακάτω εντολή για εγκατάσταση των dependencies:
-
+2. Εγκατάστησε τα dependencies:
+   ```bash
    npm install
-   
-3. Τρέξε την εφαρμογή με την παρακάτω εντολή:
+   ```
 
+3. Ξεκίνα τον dev server:
+   ```bash
    npm run dev
+   ```
+
+4. Άνοιξε στον browser τη διεύθυνση που θα εμφανιστεί στο τερματικό (συνήθως `http://localhost:5173`).
